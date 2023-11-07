@@ -16,14 +16,4 @@ To download the app, here are the steps:
 ### Now, you opened the game and can edit it however you want!
 
 ***
-Learning GDEVELOP
-If you don't know how to use Gdevelop, then I heavily recommend one of these Channels:
-
-[Official GDevelop Channel](https://www.youtube.com/@GDevelopApp), the most up-to-date source
-
-[Gem Dev](https://www.youtube.com/@TheGemDev/videos), solid learning material.
-
-[DevNami](https://www.youtube.com/watch?v=uD8p1SR0nRg&list=PLUY1lsOTtPeJuokmVnFqyXTKdOpgI2VWz&index=1), good but old.
-
-[Wishforge](https://www.youtube.com/@WishforgeGames/videos), he's a fun one, but still a bit old.
 
